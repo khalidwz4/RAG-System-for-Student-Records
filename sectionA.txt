@@ -1,0 +1,18 @@
+Student Name: John Smith
+Student ID: S001
+Courses: Computer Science 101, Mathematics 202, Physics 101
+GPA: 3.8
+Major: Computer Science
+
+Student Name: Sarah Johnson
+Student ID: S002
+Courses: Mathematics 202, English 101, History 201
+GPA: 3.5
+Major: Mathematics
+
+Student Name: Michael Chen
+Student ID: S003
+Courses: Computer Science 101, Data Structures 301, Algorithms 302
+GPA: 3.9
+Major: Computer Science
+EOF
